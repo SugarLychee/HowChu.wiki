@@ -20,18 +20,22 @@ Welcome to the Shachikukun wiki!
 * css(scss)
 * JavaScript(react)
 ### バックエンド
-* JavaScript(Node.js, Next.js,)
+* JavaScript(Node.js, Next.js)
 * Microsoft Azure
 # 環境
 未
 # 作成者
 ### 企画・編集・サーバーサイド
 名前：岡本 治樹(おかもと はるき)<br>
-mail:haruki.lychee@icloud.com
+Mail:haruki.lychee@icloud.com
 ### フロントエンド
-名前:
+名前：
+Mail
 ### フロントエンド、バックエンド
-名前:
+名前：
+Mail
+
+
 
 
 
