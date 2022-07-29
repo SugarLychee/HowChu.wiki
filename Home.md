@@ -27,13 +27,15 @@ Welcome to the Shachikukun wiki!
 # 作成者
 ### 企画・編集・サーバーサイド
 名前：岡本 治樹(おかもと はるき)<br>
-Mail:haruki.lychee@icloud.com
+Mail：haruki.lychee@icloud.com<br>
 ### フロントエンド
-名前：
-Mail
+名前：<br>
+Mail：<br>
 ### フロントエンド、バックエンド
-名前：
-Mail
+名前：<br>
+Mail：<br>
+## リポジトリURL
+[https://github.com/HarukiOkamoto/Shachikukun]
 
 
 
