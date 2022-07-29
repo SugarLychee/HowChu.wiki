@@ -32,8 +32,8 @@ Mail：haruki.lychee@icloud.com<br>
 名前：<br>
 Mail：<br>
 ### フロントエンド、バックエンド
-名前：<br>
-Mail：<br>
+名前：成 在凡(そん ちぇぼむ)<br>
+Mail：sonche875@gmail.com<br>
 ## リポジトリURL
 [https://github.com/HarukiOkamoto/Shachikukun]
 
