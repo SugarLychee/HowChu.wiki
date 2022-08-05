@@ -29,8 +29,8 @@ Welcome to the Shachikukun wiki!
 名前：岡本 治樹(おかもと はるき)<br>
 Mail：haruki.lychee@icloud.com<br>
 ### フロントエンド
-名前：<br>
-Mail：<br>
+名前：栗山 明士(くりやま めいと)<br>
+Mail：meito.kuri@gmail.com<br>
 ### フロントエンド、バックエンド
 名前：成 在凡(そん ちぇぼむ)<br>
 Mail：sonche875@gmail.com<br>
